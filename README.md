@@ -1,78 +1,70 @@
-# 👋 Hi, I'm Ridwan!
+# 📊 Data Analyst | Excel • Power BI • SQL  
 
-I'm a passionate **Data Analyst** with 1 year of experience transforming data into actionable insights using tools like **Excel**, **SQL**, **Power BI**, **Tableau**, and **Python**.
+Hi there 👋  
+I’m a Data Analyst passionate about turning raw data into meaningful insights and business decisions.
 
-I love exploring data to uncover trends, solve problems, and support decision-making with evidence. Whether it's cleaning messy datasets, building dashboards, or writing complex queries, I enjoy every step of the data analysis journey.
-
----
-
-## 🧰 Tools & Technologies
-
-- 📊 Excel | Power BI | Tableau  
-- 🐍 Python (Pandas, NumPy, Matplotlib, Seaborn)  
-- 🗃️ SQL (MySQL, PostgreSQL)  
-- 📈 Data Visualization & Dashboard Design  
-- 🧼 Data Cleaning & Preprocessing  
+I specialize in:
+- 📈 Data analysis & reporting  
+- 📊 Interactive dashboards (Power BI)  
+- 🧮 Advanced Excel (Power Query, Pivot Tables, Power Pivot)  
+- 🗄 SQL for data extraction and transformation  
 
 ---
 
-## 📌 Currently Working On
+## 🔧 Tools & Technologies
 
-- Improving my skills in data storytelling and advanced analytics  
-- Building portfolio projects using real-world datasets  
-- Learning more about data engineering and automation  
-
----
-
-## 📫 Let's Connect!
-
-- [LinkedIn](# 👋 Hi, I'm John!
-
-I'm a passionate **Data Analyst** with 1 year of experience transforming data into actionable insights using tools like **Excel**, **SQL**, **Power BI**, **Tableau**, and **Python**.
-
-I love exploring data to uncover trends, solve problems, and support decision-making with evidence. Whether it's cleaning messy datasets, building dashboards, or writing complex queries, I enjoy every step of the data analysis journey.
+- **Excel** – Advanced formulas, Pivot Tables, Power Query, dashboards  
+- **Power BI** – Data modeling, DAX, interactive dashboards, KPI reporting  
+- **SQL** – Data extraction, joins, aggregations, performance optimization  
+- **Git & GitHub** – Version control & project documentation  
 
 ---
 
-## 🧰 Tools & Technologies
+## 📂 Featured Projects
 
-- 📊 Excel | Power BI | Tableau  
-- 🐍 Python (Pandas, NumPy, Matplotlib, Seaborn)  
-- 🗃️ SQL (MySQL, PostgreSQL)  
-- 📈 Data Visualization & Dashboard Design  
-- 🧼 Data Cleaning & Preprocessing  
+### 📌 Sales Performance Dashboard (Power BI)
+- Built an interactive dashboard to track revenue, profit, and KPIs  
+- Used DAX measures for dynamic calculations  
+- Implemented data modeling with multiple related tables  
 
----
+### 📌 Customer Analysis (SQL + Excel)
+- Wrote complex SQL queries using joins and window functions  
+- Performed cohort and retention analysis  
+- Delivered executive-ready Excel reports  
 
-## 📌 Currently Working On
-
-- Improving my skills in data storytelling and advanced analytics  
-- Building portfolio projects using real-world datasets  
-- Learning more about data engineering and automation  
-
----
-
-## 📫 Let's Connect!
-
-- [LinkedIn](https://www.linkedin.com/in/your-profile)  
-- 📧 Email: your.email@example.com
+### 📌 Inventory Optimization Analysis
+- Cleaned and transformed raw datasets  
+- Identified slow-moving and high-demand products  
+- Created automated reporting template in Excel  
 
 ---
 
-> **"Without data, you're just another person with an opinion."**  
-> — W. Edwards Deming
+## 📊 What I Do
+
+✔ Clean and transform messy data  
+✔ Build automated reports  
+✔ Create executive dashboards  
+✔ Perform business & trend analysis  
+✔ Translate data into actionable insights  
 
 ---
 
-Thanks for visiting my profile! 🚀
-)  
-- 📧 Email: search4ridwan@gmail.com
+## 🌱 Currently Improving
+
+- Advanced DAX  
+- Data storytelling  
+- Dashboard UX design  
+- Performance optimization in SQL  
 
 ---
 
-> **"Without data, you're just another person with an opinion."**  
-> — W. Edwards Deming
+## 📫 Let’s Connect
+
+- LinkedIn: [Your LinkedIn URL]  
+- Email: your.email@example.com  
 
 ---
 
-*Thanks for visiting my profile! Feel free to explore my projects and connect for collaborations* 🚀
+## 💡 Fun Fact
+
+I enjoy finding patterns in data that others don’t see — and turning them into business value.
